@@ -1,0 +1,443 @@
+---
+title: "Vertiefung quantitative Methoden"
+format:
+  revealjs:
+    center: false
+    slide-number: true
+    css: slides.css
+---
+
+# Wichtige Links {.section-slide}
+
+Christof Nägele · PH FHNW & Uni Basel · März 2026
+
+::: {.links}
+[Moodle](https://moodle.fhnw.ch/course/view.php?id=67194) ·
+[Programm](https://drive.switch.ch/index.php/s/mv9eijceaIvMy1T)
+:::
+
+# Projektideen  {.section-slide}
+
+# Projektidee 01
+
+Lernen mit Realobjekten oder digitalen 3D-Modellen? Ein Vergleich im Biologieunterricht der Sekundarstufe I
+
+Loana Lienhard & Maxime Meneghin
+
+Lernende, die mit Realobjekten arbeiten, erzielen höhere Werte im konzeptuellen Verständnis biologischer Strukturen und Prozesse als Lernende, die mit digitalen 3D-Modellen arbeiten.
+
+# Projektidee 02
+
+Schülerinteressen an Themen des Geschichtsunterrichts
+
+Turhan Aydin & Cyrill Lopez
+
+Wie ausgeprägt ist das Interesse von Schülerinnen und Schülern der Sekundarstufe I an ausgewählten Themen des Geschichtsunterrichts in den Dimensionen emotionaler Valenz, subjektiver Wertschätzung und kognitiver Aktivierung?
+
+# Projektidee 03
+
+Soziale Medien
+
+Afra Kizilhan & Kyra Braun
+
+Zusammenhang zwischen problematischer Nutzung sozialer Medien und der Aufmerksamkeitsleistung von Schülerinnen und Schülern im Unterricht der Sekundarstufe I.
+
+# Projektidee 04
+
+Einfluss unterschiedlicher Bewegungspausen auf die kurzfristige Konzentrationsleistung von Schüler:Innen der Sekundarstufe I.
+
+
+Amina Amran & Rahel Welte
+
+Einfluss von drei kurzen Bewegungspausen, Dehnen (mobilisierend), Hampelmänner (aktivierend) und Ballwerfen (koordinativ), auf die Konzentrationsleistung von Schüler:Innen.
+
+# Projektidee 05
+
+Künstliche Intelligenz im Klassenzimmer
+
+Christina Bürgin & Apiramy Indrajith
+
+Welche pädagogischen Vorteile, Herausforderungen und Risiken ergeben sich für Lehrpersonen aller Leistungsniveaus der Sekundarstufe 1, durch den Einsatz von KI-Tools in unterschiedlichen Unterrichtsbereichen und aus welchen Gründen werden diese bevorzugt?
+
+
+# Projektidee 06
+
+Einfluss der Leistungsbewertung im Sportunterricht auf soziale Strukturen und Interaktionen in Schulklassen
+
+Raphael Schneider & Marco Cusato
+
+Welchen Einfluss haben Noten im Sportunterricht auf die Klassendynamiken einer Sek I Klasse?
+
+# Projektidee 07
+
+Der Zusammenhang zwischen schulischer Leistung und wahrgenommenem Leistungsdruck
+
+Sophie Ponacz & Zoé Würsch
+
+Das Ziel ist, besser zu verstehen, wann schulische Bewertungen Druck auslösen und wann sie Motivation fördern.
+
+# Projektidee 08
+
+Der Start einer Lektion als berufliche Herausforderung
+
+David Wenger & Luca Reck
+
+Wie gehen angehende Sekundarlehrpersonen in der Region Basel mit Unterrichtsstörungen zum Start des RZG-Unterrichts um?
+
+# Projektidee 09
+
+Farbe im Unterricht. Analyse zum Einﬂuss von Kleidung auf Lernende mit ASS
+
+Christopher Menz
+
+Welchen Einﬂuss hat die Farbe der Kleidung von Lehrpersonen auf das Verhalten von Lernenden mit ASS im Unterricht?
+
+
+# Projektidee 10
+
+Künstliche Intelligenz in der Unterrichtsplanung
+
+Stephanie Egli & Nilmini Widmer
+
+Wie nehmen Studierende der Pädagogischen Hochschule FHNW den Einsatz von generativer KI (z.B. ChatGPT) in der Unterrichtsplanung wahr, insbesondere in Bezug auf Planung, Strukturierung und Kreativität?
+
+# Projektidee 11
+
+Bewegungspausen im Sportunterricht
+
+Samuel Knüsel, Nicolin Graf, Sathia Sribalan
+
+Wie beeinflussen kurze Bewegungspausen (z. B. fünf Minuten Dehn- oder Koordinationsübungen) die Konzentrationsfähigkeit von SuS im Sportunterricht?
+
+# Projektidee 12
+
+Stress im Schulalltag: Professionelle Bewältigungsstrategien von Lehrpersonen der Sekundarstufe I
+
+Vanessa Babic & Vanessa Hügli
+
+Welche professionellen Strategien tragen dazu bei, dass Lehrpersonen der Sekundarstufe I, arbeitsbezogene Belastungen und Stress im Schulalltag bewältigen können?
+
+# Projektidee 13
+
+Zwischen Arbeit und Studium: Der Einfluss studentischer Erwerbstätigkeit auf Studienbelastung und Studienzufriedenheit an Schweizer Hochschulen
+
+Sinéad Sebright & Hannah Schrempp
+
+Welchen Zusammenhang der zeitliche Umfang studentischer Erwerbstätigkeit mit der wahrgenommenen Studienbelastung sowie der Studienzufriedenheit an Schweizer Hochschulen aufweist.
+
+# Durchführung eines Forschungsprojekts {.section-slide}
+
+
+# Finaler Bericht
+
+- Titlblatt
+- Abstract
+- Einführung/Problemstellung
+- Theorie (Fragestellung, Hypothesen, 
+- Methoden (Stichprobe, Messinstrumente, Ethik und Datenschutz)
+- Ergebnisse (Deskriptive Statistik, Messinstrumente prüfen, Hypothesen)
+- Diskussion
+- Literatur
+
+
+# Lesen, lesen, lesen
+
+- [FIS Bildung Literaturdatenbank](https://www.fachportal-paedagogik.de/literatur/erweiterte_suche.html?checkFormParams=1&herkunft[]=fis)  <br />
+- [ERIC](https://eric.ed.gov/)<br />
+- Übersicht [Fachdatenbanken](https://www.fhnw.ch/de/die-fhnw/bibliothek-fhnw/suchen-und-nutzen/e-medien/fachdatenbankenb)
+<br /><br />
+- [Google Scholar](https://scholar.google.com/)
+- [Swisscovery](https://fhnw.swisscovery.slsp.ch/discovery/search?vid=41SLSP_FNW:VU1)
+- KI-Tools
+
+
+# Ethik
+
+- *Forschungsethik*: Untersuchungsteilnehmende sollen in ihrer Würde und ihrem Wohlergehen geschützt werden. Umgekehrt: Weder Menschen noch Tiere sollen für wissenschaftliche Zwecke im Zuge empirischer Studien in unethischer Weise missbraucht oder geschädigt werden. <br />
+- *Wissenschaftsethik*: Wissenschaftlicher Erkenntnisgewinn soll den Regeln guter wissenschaftlicher Praxis folgen und überprüfbar sein. Umgekehrt: Forschungsergebnisse sollen nicht unkritisch behauptet, erfunden oder gestohlen werden. <br />
+
+:::{.links}
+Döring, N., & Bortz, J. (2016). Forschungs- und Wissenschaftsethik. In N. Döring & J. Bortz (Eds), _Forschungsmethoden und Evaluation in den Sozial- und Humanwissenschaften_ (pp. 121–139). Springer-Verlag.
+:::
+
+# Ethik und Datenschutz
+
+Ethische Probleme treten vor allem bei der Befragung, dem Experiment und der teilnehmenden Beobachtung auf.
+
+:::{.links}
+Friedrichs, J. (2022). Forschungsethik. In N. Baur & J. Blasius (Eds), _Handbuch Methoden der empirischen Sozialforschung_ (pp. 349–358). Springer Fachmedien. https://doi.org/10.1007/978-3-658-37985-8_21
+:::
+
+# Ethik und Datenschutz
+
+*Collecting Data*
+
+::: {.small}
+
+Respect for Persons → Prospective research participants must be recognized as “autonomous agents,” capable of thinking about their own goals and making deliberative decisions about “what shall or shall not happen to them,” including whether to participate in research.
+
+Beneficence → maximize potential benefits and minimize possible risks or harms
+
+Justice → Who benefits from research, and who carries the burden of its risks?
+
+:::
+
+*Informed Consent*  
+
+::: {.small}
+
+Disclosure → To be informed enough to properly give consent, the potential participants must know what will happen in the research
+
+Competence to Decide → A potential participant must be capable of making their own decisions about the risks and benefits of research.
+
+Voluntary Participation
+
+:::
+
+*Treatment of Data: Storage and Analysis*
+
+::: {.small}
+
+Who Has Access to Data Sets?  
+How Should We Analyze Data Ethically?
+
+:::
+
+*Publishing Ethics*
+
+::: {.small}
+
+Full Reporting of Research Results
+
+:::
+
+:::{.source}
+Crandall, C., Giner-Sorolla, R., & Biernat, M. (2024). Ethical Issues in Psychological Science: Studying Humans, Analyzing Data, Publishing Findings. In H. T. Reis, T. West, & C. M. Judd (Eds), _Handbook of Research Methods in Social and Personality Psychology_ (3rd edn, pp. 17–44). Cambridge University Press. https://doi.org/10.1017/9781009170123.003
+:::
+
+# Ethikantrag PH FHNW
+
+[Formular Ethikantrag](https://fhnw365.sharepoint.com/_layouts/15/search.aspx/?q=ethik%20antrag%20ph)
+
+Für Qulifikationsarbeiten sollte dieses Formular durchgearbeitet werden, darf aber nicht der Ethikkommission zugestellt werden. 
+Vorgehen ist mit Dozent:in zu besprechen! 
+
+# Tag 2 {.section-slide} 
+
+# Projektplanung
+
+
+<table style="width:100%; font-size:0.5em;">
+<colgroup>
+<col style="width:5%">
+<col style="width:50%">
+<col style="width:15%">
+<col style="width:15%">
+</colgroup>
+
+<tr>
+<th>Phase</th>
+<th>Inhalt</th>
+<th style="text-align:right">Realistischer Aufwand pro Person</th>
+<th style="text-align:right">Zeitplanung</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>Einarbeitung Kommentare Bericht, ergänzende Literaturrecherche und Überarbeitung theoretischer Rahmen</td>
+<td style="text-align:right">24–40 h</td>
+<td style="text-align:right">Wochen 1–3</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Forschungsfrage, Hypothesen und Variablenmodell präzisieren, dazu Einarbeitung in Messtheorien</td>
+<td style="text-align:right">15–20 h</td>
+<td style="text-align:right">Woche 3–4</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Studiendesign und Interventionsplanung</td>
+<td style="text-align:right">20–30 h</td>
+<td style="text-align:right">Wochen 4–5</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Auswahl, Anpassung und Testung der Messinstrumente (Pretest)</td>
+<td style="text-align:right">20–30 h</td>
+<td style="text-align:right">Wochen 5–6</td>
+</tr>
+
+<tr>
+<td>5</td>
+<td>Organisation mit Schulen und Lehrpersonen</td>
+<td style="text-align:right">10–15 h</td>
+<td style="text-align:right">Wochen 6–7</td>
+</tr>
+
+<tr>
+<td>6</td>
+<td>Information der Eltern und Einholen der Einverständnisse (~150)</td>
+<td style="text-align:right">20–30 h</td>
+<td style="text-align:right">Wochen 7–9</td>
+</tr>
+
+<tr>
+<td>7</td>
+<td>Durchführung der Datenerhebung / Intervention</td>
+<td style="text-align:right">20–30 h</td>
+<td style="text-align:right">Wochen 9–11</td>
+</tr>
+
+<tr>
+<td>8</td>
+<td>Datenaufbereitung und Einführung in R, Einführung in R und Konzepte der Datenablage</td>
+<td style="text-align:right">25–40 h</td>
+<td style="text-align:right">Wochen 11–12</td>
+</tr>
+
+<tr>
+<td>9</td>
+<td>Deskriptive und inferenzstatistische Analysen, vorausgesetzt statistische Grundlagen sind bekannt</td>
+<td style="text-align:right">20–30 h</td>
+<td style="text-align:right">Wochen 12–13</td>
+</tr>
+
+<tr>
+<td>10</td>
+<td>Darstellung der Ergebnisse (Tabellen, Grafiken, Text)</td>
+<td style="text-align:right">15 h</td>
+<td style="text-align:right">Woche 13–14</td>
+</tr>
+
+<tr>
+<td>11</td>
+<td>Schreiben des Berichts inkl. Überarbeitung und Korrekturlesen</td>
+<td style="text-align:right">35–55 h</td>
+<td style="text-align:right">Wochen 14–16</td>
+</tr>
+
+<tr>
+<td></td>
+<td></td>
+<td > </td>
+</tr>
+
+
+</table>
+
+:::{.small}
+Totaler Aufwand für eine Person: 224–340 Stunden.<br>
+Nicht eingerechnet sind Koordinationsarbeiten in der Gruppe.<br><br>
+Totaler Aufwand pro Gruppe für Betreuung: 60–96 Stunden.
+:::
+
+# Projektplanung Modul
+
+<table style="width:100%; font-size:0.5em;">
+<colgroup>
+<col style="width:10%">
+<col style="width:55%">
+<col style="width:40%">
+</colgroup>
+
+<tr>
+<th>Phase</th>
+<th>Inhalt</th>
+<th style="text-align:right">Realistischer Aufwand pro Person</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td> Einarbeitung in Theorie und Darstellung</td>
+<td style="text-align:right">8 h</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td> Einarbeitung in Forschungsfrage, Hypothesen</td>
+<td style="text-align:right">6 - 8 h</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td> Einarbeitung Studiendesign </td>
+<td style="text-align:right">4 - 8 h</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td> Einarbeitung Messinstrumente</td>
+<td style="text-align:right">6 - 8 h</td>
+</tr>
+
+<tr>
+<td>5</td>
+<td> Organisation mit Schulen und Lehrpersonen</td>
+<td style="text-align:right">0 h</td>
+</tr>
+
+<tr>
+<td>6</td>
+<td> Einarbeitung Information der Eltern</td>
+<td style="text-align:right">4 h</td>
+</tr>
+
+<tr>
+<td>7</td>
+<td> Daten sichten </td>
+<td style="text-align:right">4 h</td>
+</tr>
+
+<tr>
+<td>8</td>
+<td> Einführung in R, Einführung in R</td>
+<td style="text-align:right">4 - 8 h</td>
+</tr>
+
+<tr>
+<td>9</td>
+<td>Deskriptive und inferenzstatistische Analysen, inkl. Lektüre statistische Grundlagen</td>
+<td style="text-align:right">22 -32 h</td>
+</tr>
+
+<tr>
+<td>10</td>
+<td>Darstellung der Ergebnisse (Tabellen, Grafiken, Text)</td>
+<td style="text-align:right">8 - 16 h</td>
+</tr>
+
+<tr>
+<td>11</td>
+<td>Schreiben des Berichts inkl. Überarbeitung und Korrekturlesen</td>
+<td style="text-align:right">24 - 32 h</td>
+</tr>
+
+<tr>
+<td></td>
+<td></td>
+<td > </td>
+</tr>
+
+
+</table>
+
+:::{.small}
+Totaler Aufand für eine Person 90 - 128 Stunden. 
+:::
+
+
+# Projekte {.section-slide}
+
+Wir stellen Sie ein: drei Projekte.
+
+# digibe
+
+Förderung der Berufswahl Sek I, Reflexion
+
+Sozial kognitives Modell 
+
+
+
