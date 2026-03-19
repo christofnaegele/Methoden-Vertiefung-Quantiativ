@@ -4,6 +4,10 @@ format:
   revealjs:
     center: false
     slide-number: true
+    controls: true
+    progress: true
+    transition: none
+    smaller: false
     css: slides.css
 ---
 
@@ -431,7 +435,7 @@ Totaler Aufand für eine Person 90 - 128 Stunden.
 
 # Projekte {.section-slide}
 
-Wir stellen Sie ein: drei Projekte.
+Wir stellen Sie ein: Projektmitarbeiter:innen gesucht!
 
 # digibe
 
